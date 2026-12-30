@@ -12,3 +12,6 @@ RITUAL 1.0 — обновлённая визуальная сборка
 - Версия service worker обновлена для принудительного получения новых файлов.
 
 Данные тренировок хранятся локально в браузере. Перед очисткой данных браузера или сменой устройства экспортируйте программу в TXT.
+
+
+Release update: removed program copy, delete and trash controls. Program changes are maintained through app updates.

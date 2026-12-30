@@ -221,3 +221,11 @@ body:has(.screen-head) .app-shell{min-height:calc(100svh - 66px);}
 .weight-chip.dual{gap:3px!important;padding:5px 6px!important;min-width:0!important}
 .weight-chip.dual input{width:39px!important;min-width:0!important;font-family:var(--marker)!important;font-size:13px!important}
 .weight-chip.dual span{font-size:12px!important;font-weight:900!important;opacity:.65}
+
+/* RITUAL v5: hand-lettered image labels and a slightly lifted home composition. */
+.day-title-image{display:block;width:100%;max-width:112px;max-height:49px;object-fit:contain;object-position:left center;margin-top:3px;position:relative;z-index:1;filter:drop-shadow(0 1px 0 #fff6)}
+.day-num{position:relative;z-index:1}
+body:has(.program-tabs) .section-kicker,
+body:has(.program-tabs) .days-grid,
+body:has(.program-tabs) .bottom-actions{transform:translateY(-3.5svh)}
+@media(max-width:420px){.day-title-image{max-width:102px;max-height:47px}}
