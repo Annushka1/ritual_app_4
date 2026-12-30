@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#24142f" />
+  <meta name="description" content="RITUAL — уютный дневник тренировок" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="styles.css" />
+  <title>RITUAL</title>
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <button class="icon-btn" id="settingsBtn" aria-label="Настройки">⚙</button>
+    <div class="brand">RITUAL <span>✦</span></div>
+    <button class="icon-btn" id="addProgramBtn" aria-label="Добавить программу">＋</button>
+  </header>
+  <main id="app" class="app-shell"></main>
+  <input id="fileInput" type="file" accept=".txt,text/plain" hidden />
+  <script src="app.js"></script>
+  <script>
+    if ('serviceWorker' in navigator) window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(()=>{}));
+  </script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="180" viewBox="0 0 180 180">
+ <filter id="wool"><feTurbulence type="fractalNoise" baseFrequency=".72" numOctaves="3" seed="12"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="table" tableValues="0 .18"/></feComponentTransfer></filter>
+ <rect width="180" height="180" filter="url(#wool)" opacity=".8"/>
+ <g fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="1"><path d="M0 16q9-5 18 0t18 0t18 0t18 0t18 0t18 0t18 0t18 0t18 0"/><path d="M0 56q9-5 18 0t18 0t18 0t18 0t18 0t18 0t18 0t18 0t18 0"/><path d="M0 96q9-5 18 0t18 0t18 0t18 0t18 0t18 0t18 0t18 0t18 0"/><path d="M0 136q9-5 18 0t18 0t18 0t18 0t18 0t18 0t18 0t18 0t18 0"/></g>
+</svg>
